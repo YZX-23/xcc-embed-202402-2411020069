@@ -1,0 +1,17 @@
+Installing pyserial...
+Requirement already satisfied: pip in .\.venv\lib\python3.14\site-packages (26.2.1)
+Collecting pip
+  Downloading pip-26.3-py3-none-any.whl.metadata (4.6 kB)
+Downloading pip-26.3-py3-none-any.whl (2.0 MB)
+   ---------------------------------------- 2.0/2.0 MB 4.9 MB/s  0:00:00
+Installing collected packages: pip
+  Attempting uninstall: pip
+    Found existing installation: pip 26.2.1
+    Uninstalling pip-26.2.1:
+      Successfully uninstalled pip-26.2.1
+Successfully installed pip-26.3
+Collecting pyserial>=3.5 (from -r D:\Codex\workspace\2026-12-01\dht11-lcd-4-45-135-windows\outputs\SmartEnvLab\host\requirements.txt (line 1))
+  Downloading pyserial-3.5-py2.py3-none-any.whl.metadata (1.6 kB)
+Downloading pyserial-3.5-py2.py3-none-any.whl (90 kB)
+Installing collected packages: pyserial
+Successfully installed pyserial-3.5
